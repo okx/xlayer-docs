@@ -1,6 +1,6 @@
 # Snapshots
 
-Using snapshots significantly reduces the initial sync time for X Layer RPC nodes. Snapshots are updated regularly and can be used with both **geth** and **reth** execution clients.
+Using snapshots significantly reduces the initial sync time for X Layer RPC nodes. Snapshots are updated regularly and can be used with the **reth** execution client.
 
 > **💡 Recommended**: For most users, we recommend using the [one-click setup script](./setup-rpc) which automatically handles snapshot download and extraction. This page is intended for advanced users who need to manually download snapshots (e.g., for data recovery or custom setups).
 
@@ -18,18 +18,13 @@ If you prefer to manually download and set up snapshots instead of using the one
 | Network | Client | Snapshot Type | Download Command |
 | ------- | ------ | ------------- | ---------------- |
 | Mainnet | Reth   | Archive       | `wget https://static.okx.com/cdn/chain/xlayer/snapshot/$(curl -s https://static.okx.com/cdn/chain/xlayer/snapshot/reth-mainnet-latest)` |
-| Mainnet | Geth   | Archive       | `wget https://static.okx.com/cdn/chain/xlayer/snapshot/$(curl -s https://static.okx.com/cdn/chain/xlayer/snapshot/geth-mainnet-latest)` |
 | Testnet | Reth   | Archive       | `wget https://static.okx.com/cdn/chain/xlayer/snapshot/$(curl -s https://static.okx.com/cdn/chain/xlayer/snapshot/reth-testnet-latest)` |
-| Testnet | Geth   | Archive       | `wget https://static.okx.com/cdn/chain/xlayer/snapshot/$(curl -s https://static.okx.com/cdn/chain/xlayer/snapshot/geth-testnet-latest)` |
 
 ## 📋 Quick Reference
 
 ### Download Example
 
 ```bash
-# Download mainnet geth snapshot
-wget https://static.okx.com/cdn/chain/xlayer/snapshot/$(curl -s https://static.okx.com/cdn/chain/xlayer/snapshot/geth-mainnet-latest)
-
 # Download mainnet reth snapshot
 wget https://static.okx.com/cdn/chain/xlayer/snapshot/$(curl -s https://static.okx.com/cdn/chain/xlayer/snapshot/reth-mainnet-latest)
 ```
