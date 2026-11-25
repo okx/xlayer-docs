@@ -50,7 +50,6 @@ module.exports = [
             path: '/developer/bridge/overview',
             children: [
               '/developer/bridge/get-testnet-okb-from-faucet',
-              '/developer/bridge/usdc-on-x-layer',
               ],
           },
 
@@ -166,12 +165,6 @@ module.exports = [
         ],
         },
 
-        {
-          title: 'Network Status',
-          icon: 'okx-defi-okbc-resources',
-          externalLink: 'https://status.xlayer.tech',
-          children: [],
-        },
       ],
       },
       {
